@@ -25,27 +25,12 @@
 </p>
 
 <p align="center">
-  <img src="assets/zhenji-hero.jpg" width="340" alt="帧集：所见即创作">
+  <img src="assets/settings-1.3.1.png" width="740" alt="帧集通用设置，左上角显示白底橘色相机图标">
 </p>
 
 ## 捕捉、编辑、整理，一条本地工作流
 
 帧集把截图、录屏和临时素材收集放进同一个 macOS 应用。高频操作从快捷键开始，结果可以直接复制、保存、继续编辑或集中放入采集板，减少在多个工具之间来回切换。
-
-<table>
-  <tr>
-    <td align="center"><img src="assets/feature-screenshot.jpg" width="100%" alt="截图"><br><strong>截图</strong></td>
-    <td align="center"><img src="assets/feature-ocr-translate.jpg" width="100%" alt="识别与翻译"><br><strong>识别与翻译</strong></td>
-    <td align="center"><img src="assets/feature-recording.jpg" width="100%" alt="录屏"><br><strong>录屏</strong></td>
-    <td align="center"><img src="assets/feature-teleprompter.jpg" width="100%" alt="提词器"><br><strong>提词器</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/feature-capture-card.jpg" width="100%" alt="采集卡"><br><strong>采集卡</strong></td>
-    <td align="center"><img src="assets/feature-capture-board.jpg" width="100%" alt="采集板"><br><strong>采集板</strong></td>
-    <td align="center"><img src="assets/feature-editor.jpg" width="100%" alt="视频编辑工作台"><br><strong>视频编辑工作台</strong></td>
-    <td align="center"><img src="assets/feature-beautify.jpg" width="100%" alt="画面美化"><br><strong>画面美化</strong></td>
-  </tr>
-</table>
 
 | 截图 | 录屏 | 采集卡与采集板 |
 | --- | --- | --- |
@@ -54,25 +39,24 @@
 | 滚动长图、OCR、二维码与本地图片翻译 | 暂停继续、录中标记与范围提示 | 筛选、Quick Look、批量复制和拖出 |
 | 快速复制、保存或加入采集板 | 本地编辑、自动缩放与导出 | 扇形浏览、键盘操作与手动清空 |
 
-## 当前版本 1.3.0
+[查看往期功能海报（1.3.0 页面）](https://github.com/AidenXu-1/Zhenji/blob/v1.3.0/README.md#捕捉编辑整理一条本地工作流)
 
-正在使用 1.2.0？打开帧集菜单，选择「检查更新…」，依次点击「下载更新」和「重启并安装」。已有的素材和设置会保留。
+## 当前版本 1.3.1
 
-- 连续用帧集截图时，小卡留在原位，截图会取到它背后的画面。
-- 收起的小卡可拖出当前格式的整叠素材。按 ↑ 展开可浏览和拖出单张，按 ↓ 收回。在收起状态再按 ↓，即可打开屏幕底部的采集板。
-- 底部采集板支持搜索、按格式筛选、框选、批量复制和拖出。按 ↑ 可回到原位的小卡。
-- 优化素材较多时的打开和切换，调整旧版 macOS 上文字识别的接口调用。
+帧集换上了白底橘色渐变相机图标。Dock、设置页、「关于」和录屏工作台现在使用同一款相机标志。macOS 顶部菜单栏继续随系统明暗显示单色相机。
 
-[查看完整版本说明](https://github.com/AidenXu-1/Zhenji/releases/tag/v1.3.0)
+使用 1.3.0 的用户可在「设置 → 关于」点「检查更新」，下载后选择「重启并安装」。已有素材和设置会保留。
+
+[查看完整版本说明](https://github.com/AidenXu-1/Zhenji/releases/tag/v1.3.1)
 
 ## 下载与安装
 
 支持 **macOS 15 或更高版本**和 **Apple Silicon Mac**。
 
 <p>
-  <a href="https://github.com/AidenXu-1/Zhenji/releases/download/v1.3.0/Zhenji-1.3.0-macOS-arm64.dmg"><strong>下载 DMG（推荐）</strong></a>
+  <a href="https://github.com/AidenXu-1/Zhenji/releases/download/v1.3.1/Zhenji-1.3.1-macOS-arm64.dmg"><strong>下载 DMG（推荐）</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/AidenXu-1/Zhenji/releases/download/v1.3.0/Zhenji-1.3.0-macOS-arm64.zip">下载 ZIP</a>
+  <a href="https://github.com/AidenXu-1/Zhenji/releases/download/v1.3.1/Zhenji-1.3.1-macOS-arm64.zip">下载 ZIP</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/AidenXu-1/Zhenji/releases/latest">查看最新 Release</a>
 </p>
