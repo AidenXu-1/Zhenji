@@ -1,110 +1,33 @@
 <p align="center">
-  <img src="assets/zhenji-logo.svg" width="104" alt="帧集相机笑脸标志">
-</p>
-
-<h1 align="center">帧集</h1>
-
-<p align="center">
-  为 macOS 打造的本地截图、录屏与素材采集工具。
-  <br>
-  从捕捉、编辑到整理，让一次工作在同一条流程里完成。
+  <img src="assets/zhenji-hero.jpg" alt="帧集，Mac 上的截图、录屏与素材采集工具。右侧是展开的采集卡。">
 </p>
 
 <p align="center">
-  macOS 15+ &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; 本机处理 &nbsp;·&nbsp; 公开版本
+  <a href="https://github.com/AidenXu-1/Zhenji/releases/latest"><strong>下载帧集 Mac 版</strong></a>
+  &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; macOS 15 及以上
 </p>
+
+## 把几张截图，一起拖进文档
+
+看参考资料时可以连续截图。编辑完一张，素材就能留在悬浮采集卡里。继续用帧集截图，卡片会让出背后的画面。回到文档，直接拖走整叠，或者按 **↑** 展开，挑一张拖走。
+
+按 **↓**，屏幕底部会打开采集板。图片、视频、音频和文字都能放在这里。按文件类型筛选，或输入文件名搜索，再框选需要的几份，一起复制或拖出。
 
 <p align="center">
-  <a href="https://github.com/AidenXu-1/Zhenji/releases/latest"><strong>下载最新版本</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#下载与安装">安装说明</a>
-  &nbsp;·&nbsp;
-  <a href="PRIVACY.md">隐私说明</a>
-  &nbsp;·&nbsp;
-  <a href="SUPPORT.md">问题反馈</a>
+  <img src="assets/collection-board.png" alt="底部采集板里并排放着三张海岸分镜和两份拍摄笔记，可以从这里框选素材。">
 </p>
 
-<p align="center">
-  <img src="assets/settings-1.3.1.png" width="740" alt="帧集通用设置，左上角显示白底橘色相机图标">
-</p>
+## 截下网页，直接用里面的文字
 
-## 捕捉、编辑、整理，一条本地工作流
+圈选一块屏幕、一个窗口，或边滚动边截成长图。在截图上圈重点、加箭头、打码，再复制到聊天或文档。遇到图片里的文字，点「提取文字」就能复制。点「翻译」可以把译文放回原图，再保存成图片。
 
-帧集把截图、录屏和临时素材收集放进同一个 macOS 应用。高频操作从快捷键开始，结果可以直接复制、保存、继续编辑或集中放入采集板，减少在多个工具之间来回切换。
+## 录一段别人能跟着做的演示
 
-| 截图 | 录屏 | 采集卡与采集板 |
-| --- | --- | --- |
-| 区域、窗口、全屏和上次范围 | 全屏、窗口和自定义区域 | 图片、视频、音频、文本与常用文件 |
-| 标注、圆角、阴影和固定截图 | 系统声音、麦克风和摄像头 | 文件夹、压缩包与混合素材收集 |
-| 滚动长图、OCR、二维码与本地图片翻译 | 暂停继续、录中标记与范围提示 | 筛选、Quick Look、批量复制和拖出 |
-| 快速复制、保存或加入采集板 | 本地编辑、自动缩放与导出 | 扇形浏览、键盘操作与手动清空 |
-
-[查看往期功能海报（1.3.0 页面）](https://github.com/AidenXu-1/Zhenji/blob/v1.3.0/README.md#捕捉编辑整理一条本地工作流)
-
-## 当前版本 1.3.1
-
-帧集换上了白底橘色渐变相机图标。Dock、设置页、「关于」和录屏工作台现在使用同一款相机标志。macOS 顶部菜单栏继续随系统明暗显示单色相机。
-
-使用 1.3.0 的用户可在「设置 → 关于」点「检查更新」，下载后选择「重启并安装」。已有素材和设置会保留。
-
-[查看完整版本说明](https://github.com/AidenXu-1/Zhenji/releases/tag/v1.3.1)
+录下屏幕操作，同时收进麦克风讲解和系统声音。打开摄像头可以同框出镜。录完在时间线上剪掉多余片段，让镜头放大关键操作，再导出成片。要继续做后期，也可以分别导出屏幕、摄像头和声音素材。
 
 ## 下载与安装
 
-支持 **macOS 15 或更高版本**和 **Apple Silicon Mac**。
+1. 从[最新版本](https://github.com/AidenXu-1/Zhenji/releases/latest)下载以 `.dmg` 结尾的安装包，打开后把「帧集」拖入「应用程序」。
+2. 首次打开时，按引导开启屏幕录制权限。从菜单栏选择「截图」，圈选一块区域，就能开始标注或复制。
 
-<p>
-  <a href="https://github.com/AidenXu-1/Zhenji/releases/download/v1.3.1/Zhenji-1.3.1-macOS-arm64.dmg"><strong>下载 DMG（推荐）</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AidenXu-1/Zhenji/releases/download/v1.3.1/Zhenji-1.3.1-macOS-arm64.zip">下载 ZIP</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AidenXu-1/Zhenji/releases/latest">查看最新 Release</a>
-</p>
-
-1. 打开 DMG，把“帧集”拖入“应用程序”。
-2. 首次启动若被 macOS 拦截，进入“系统设置 → 隐私与安全性”，在“安全性”区域点击“仍要打开”。
-3. 按应用内引导授予屏幕录制权限；只有使用对应功能时，才需要麦克风或摄像头权限。
-4. macOS 授权后若功能没有立即生效，请退出并重新打开帧集。
-
-### App 内更新
-
-安装 1.1.1 或更高版本后，在“设置 → 关于”点击“检查更新”，发现新版后可下载并重启安装。检查、下载和安装均由你点击决定；截图编辑、录制、导出或资料保存未完成时，会等待当前工作完成。
-
-**1.0.2 及更早版本需要先手动安装一次最新版。** 之后可使用 App 内更新。更新只替换应用，继续使用已有资料和设置。
-
-<details>
-<summary><strong>校验下载文件</strong></summary>
-
-下载同一版本的 `SHA256SUMS.txt` 后，在文件所在目录执行：
-
-```bash
-shasum -a 256 -c SHA256SUMS.txt
-codesign --verify --deep --strict --verbose=4 /Applications/帧集.app
-```
-
-校验和用于确认下载文件字节一致；`codesign` 用于检查 App 包体签名完整性。
-
-</details>
-
-## 本机处理与权限
-
-- 无需注册账户，不包含广告、行为分析或遥测上报。
-- 截图、录屏、OCR、二维码识别和图片翻译默认在用户的 Mac 上处理。
-- 用户内容不会由帧集主动上传；图片翻译所需的语言资源可能由 macOS 首次准备。
-- 屏幕录制、麦克风、摄像头和按键显示相关权限均由 macOS 管理，可随时在“系统设置 → 隐私与安全性”中撤销。
-
-详细的数据与剪贴板边界见 [隐私说明](PRIVACY.md)。提交公开问题前，请遮挡账号、聊天内容、文件路径和其他敏感信息。
-
-## 当前支持边界
-
-- 仅支持 Apple Silicon Mac，Intel Mac 暂未列入支持范围。
-- 当前以单显示器工作流为稳定范围；跨显示器、混合缩放比例和二维滚动拼接仍在完善。
-- 长截图当前仅提供手动滚动；动态变化或虚拟化程度很高的网页可能需要回滚调整，暂不提供自动滚动入口。
-
-更多说明见 [已知限制](KNOWN_ISSUES.md)。
-
-## 关于这个仓库
-
-此仓库是帧集的**公开下载与支持页面**，用于提供安装包、版本说明、校验和及问题反馈。仓库不包含产品源码，也不以开源许可证发布。
-
-遇到问题时，请先查看 [已知限制](KNOWN_ISSUES.md)，再通过 [GitHub Issues](https://github.com/AidenXu-1/Zhenji/issues) 提交可复现信息。
+[最新版本与 ZIP 下载](https://github.com/AidenXu-1/Zhenji/releases/latest) · [首次打开与使用帮助](SUPPORT.md) · [隐私说明](PRIVACY.md) · [反馈问题](https://github.com/AidenXu-1/Zhenji/issues)

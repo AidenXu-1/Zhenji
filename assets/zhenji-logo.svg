@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
   <title id="title">帧集相机笑脸标志</title>
-  <desc id="desc">相机从左上的亮橘渐变到右下的焦橙，深橘色镜头里有一道白色笑弧，画布背景透明。</desc>
+  <desc id="desc">白色圆角底板上是一台橘色渐变相机，镜头中有一道白色笑弧。</desc>
   <defs>
     <linearGradient id="camera-ink" x1="230" y1="210" x2="798" y2="827" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#F58B36"/>
@@ -12,7 +12,8 @@
     </linearGradient>
   </defs>
 
-  <!-- Camera silhouette. About 19% clear space is built into the square artboard. -->
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="#fff" stroke="#d9d7d3" stroke-width="2"/>
+  <g transform="translate(162 161) scale(.685)">
   <path fill="url(#camera-ink)" d="M230 316C230 293 248 275 271 275H279C290 275 297 268 297 257V247C297 226 314 209 335 209H425C446 209 464 226 464 247V257C464 268 471 275 482 275H526C676 275 798 397 798 548C798 702 673 827 519 827H501C351 827 230 705 230 555Z"/>
 
   <!-- Lens ring and face. -->
@@ -23,4 +24,5 @@
 
   <!-- Viewfinder glint. -->
   <path d="M290 418V353C290 341 300 331 312 331H377" fill="none" stroke="#FFDFB9" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>
